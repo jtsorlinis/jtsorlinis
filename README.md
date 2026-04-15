@@ -8,3 +8,4 @@
 ## Educational
 - [Rendering tutorial](https://jtsorlinis.github.io/rendering-tutorial/): An interactive tutorial on how basic rasterization and rendering work.
 - [JavaScript renderer](https://jtsorlinis.github.io/js-renderer/): A software renderer written in TypeScript (JavaScript), built upon the rendering tutorial work.
+  - [Rendering evolution](https://jtsorlinis.github.io/js-renderer/journey): A small journey throughout rendering history built upon the above renderer

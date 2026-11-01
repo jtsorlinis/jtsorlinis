@@ -2,6 +2,7 @@
 
 ### Fun (Compute shaders)
 - [Boids](https://jtsorlinis.github.io/BoidsUnity/): A flocking simulation that can run onthe GPU using compute shaders, allowing millions of boids at once.
+  - [Boids WebGPU](https://jtsorlinis.github.io/BoidsWebGPU/): A pure WebGPU version using three.js.
 - [Game of Life](https://jtsorlinis.github.io/GameOfLife/): An interactive Conway's game of life running on the GPU via compute shaders.
 - [nBody](https://jtsorlinis.github.io/nBodyWebGPU/): An nBody simulation running on the GPU via compute shaders
 

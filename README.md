@@ -1,12 +1,17 @@
 ## Some stuff I made in my spare time
 
-### Fun (Compute shaders)
-- [Boids](https://jtsorlinis.github.io/BoidsUnity/): A flocking simulation that can run on the GPU using compute shaders, allowing millions of boids at once.
-  - [Boids WebGPU](https://jtsorlinis.github.io/BoidsWebGPU/): A pure WebGPU version of the above, built with three.js and compute shaders.
-- [Game of Life](https://jtsorlinis.github.io/GameOfLife/): An interactive Conway's game of life running on the GPU via compute shaders.
-- [nBody](https://jtsorlinis.github.io/nBodyWebGPU/): An nBody simulation running on the GPU via compute shaders
+### GPU simulations
+- [Boids](https://jtsorlinis.github.io/BoidsUnity/): A flocking simulation in Unity, running up to 67 million boids on the GPU.
+  - [Boids WebGPU](https://jtsorlinis.github.io/BoidsWebGPU/): A port to three.js and WebGPU.
+- [Game of Life](https://jtsorlinis.github.io/GameOfLife/): Conway's Game of Life with billions of cells in real time.
+- [nBody](https://jtsorlinis.github.io/nBodyWebGPU/): An n-body simulation you can switch between CPU and GPU.
 
-## Educational
-- [Rendering tutorial](https://jtsorlinis.github.io/rendering-tutorial/): An interactive tutorial on how basic rasterization and rendering work.
-- [JavaScript renderer](https://jtsorlinis.github.io/js-renderer/): A software renderer written in TypeScript (JavaScript), built upon the rendering tutorial work.
-  - [Rendering evolution](https://jtsorlinis.github.io/js-renderer/journey): A small journey throughout rendering history built upon the above renderer
+### Rendering
+- [Pyrite](https://jtsorlinis.github.io/Pyrite/): Nanite-style virtual geometry in WebGPU.
+- [Software renderer](https://jtsorlinis.github.io/js-renderer/): A CPU-only 3D renderer in TypeScript, with no WebGL.
+  - [Rendering evolution](https://jtsorlinis.github.io/js-renderer/journey): A short journey through rendering history.
+- [Rendering tutorial](https://jtsorlinis.github.io/rendering-tutorial/): An interactive guide to how rasterization works.
+
+### Games and mods
+- [BetterReplay](https://github.com/jtsorlinis/BetterReplay): Automatic takeoff and landing replays for Microsoft Flight Simulator 2024.
+- [Stall Tactics](https://jtsorlinis.github.io/StallTactics/): A game about choosing the right urinal.

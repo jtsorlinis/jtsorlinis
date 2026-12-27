@@ -7,7 +7,7 @@
 - [nBody](https://jtsorlinis.github.io/nBodyWebGPU/): An n-body simulation you can switch between CPU and GPU.
 
 ### Rendering
-- [Pyrite](https://jtsorlinis.github.io/Pyrite/): Nanite-style virtual geometry in WebGPU.
+- [Pyrite](https://jtsorlinis.github.io/Pyrite/): A Nanite-inspired virtual geometry renderer built from scratch in WebGPU, dynamically selecting geometry down to individual clusters.
 - [Software renderer](https://jtsorlinis.github.io/js-renderer/): A CPU-only 3D renderer in TypeScript, with no WebGL.
   - [Rendering evolution](https://jtsorlinis.github.io/js-renderer/journey): A short journey through rendering history.
 - [Rendering tutorial](https://jtsorlinis.github.io/rendering-tutorial/): An interactive guide to how rasterization works.
